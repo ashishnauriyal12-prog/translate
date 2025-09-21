@@ -1,0 +1,40 @@
+.navebar {
+    background-color: brown;
+    border-radius: 18px;
+}
+
+.navebar ul {
+    overflow: auto;
+}
+.navebar li {
+    float: left;
+    list-style: none;
+    margin: 10px 35px;
+}
+
+.navebar li a {
+    padding: 3px 3px;
+    text-decoration: none;
+    color: white;
+}
+
+.navebar li a:hover {
+    background-color: black;
+}
+
+.searchbar {
+    float: right;
+    color: white;
+    padding: 5px 20px;
+}
+
+.navebar input {
+    border: 2px solid black;
+    border-radius: 14px;
+    padding: 3px 14px;
+}
+
+.main img {
+    width: 100px;
+    height: 100px;
+}
